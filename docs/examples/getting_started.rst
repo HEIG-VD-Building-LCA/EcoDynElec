@@ -16,13 +16,13 @@ Conventional install
 
 Typical python installation softwares such as ``pip`` or ``conda`` can
 be used to install ``ecodynelec`` from your local copy of the git. To do
-so, use a prompt or a terminal and move inside the ``ecodynelec/``
+so, use a prompt or a terminal and move inside the ``EcoDynElec/``
 directory. From there, use ``pip`` (example) or ``conda`` to install.
 The following attempt will trigger the installation by executing the
 ``setup.py`` file.
 
->> cd /path-to-ecodynelec-copy/ecodynelec/
->> python -m pip install ecodynelec
+>> cd /path-to-ecodynelec-copy/EcoDynElec/
+>> python -m pip install ./
 
 Now ``ecodynelec`` can be imported and used as any other python package.
 If you wish to contribute in developing ``elecodyn``, using the
@@ -30,11 +30,11 @@ If you wish to contribute in developing ``elecodyn``, using the
 documentation <https://pip.pypa.io/en/stable/topics/local-project-installs/#editable-installs>`__)
 
 An alternative is to use python to directly trigger the ``setup.py``
-file within the ``ecodynelec/`` directory. More on this in the `official
+file within the ``EcoDynElec/`` directory. More on this in the `official
 Python
 documentation <https://docs.python.org/3/install/#distutils-based-source-distributions>`__.
 
->> cd /path-to-ecodynelec-copy/ecodynelec/
+>> cd /path-to-ecodynelec-copy/EcoDynElec/
 >> python setup.py install
 
 If experiencing issues using ``ecodynelec`` in notebooks, the
