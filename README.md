@@ -35,14 +35,14 @@ After cloning the repository, the package can be used and installed in different
 
 Typical python installation softwares such as `pip` or `conda` can be used to install
 `ecodynelec` from your local copy of the git. To do so, use a prompt or a terminal and 
-move inside the `ecodynelec/` directory. From there, use `pip` (example) or `conda`
+move inside the `EcoDynElec/` directory. From there, use `pip` (example) or `conda`
 to install.
 
     >> cd /path-to-ecodynelec-copy/EcoDynElec/
     
     >> python -m pip install ./
 
-An alternative is to use python to trigger the `setup.py` file within the `ecodynelec/`
+An alternative is to use python to trigger the `setup.py` file within the `EcoDynElec/`
 directory. More on this in the [official Python documentation](https://packaging.python.org/en/latest/tutorials/installing-packages/#installing-from-a-local-src-tree).
 
     >> cd /path-to-ecodynelec-copy/EcoDynElec/
